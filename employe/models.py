@@ -1,5 +1,5 @@
 from django.db import models
-
+# DECLCLARATION DE LA CLASSE EMPLOYE POUR LA BASE DE DONNEES
 class Employe(models.Model):
     nom = models.CharField(max_length=100)
     email = models.EmailField()
