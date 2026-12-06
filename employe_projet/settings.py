@@ -29,7 +29,6 @@ ALLOWED_HOSTS = []
 
 
 # Application definition
-# apres avoir créé l'application employe, il faut l'ajouter à la liste des applications installées
 
 INSTALLED_APPS = [
     'django.contrib.admin',
