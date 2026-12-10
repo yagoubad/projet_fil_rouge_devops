@@ -30,7 +30,7 @@ ALLOWED_HOSTS = []
 
 # Application definition
 
-#commentaire: j'ai ajouté l'application employe à la liste des applications installées
+#commentaire: j'ai ajouté  installées
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
